@@ -3,289 +3,72 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sarmon Group</title>
-  <meta name="description" content="Sarmon Group — delivering excellence across industries. Building a better future through innovation, integrity, and partnership." />
+  <title>SARMON — SAR Research Group</title>
+  <meta name="description" content="SARMON is a research group from Politecnico di Milano — Geoinformatics Engineering, working on Sentinel-1 SAR processing and damage detection." />
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
 
-  <!-- NAV -->
-  <header id="site-header">
-    <nav class="container nav">
-      <a href="#" class="logo">
-        <span class="logo-mark">S</span>
-        <span class="logo-text">Sarmon<span>Group</span></span>
+  <div class="noise"></div>
+
+  <main>
+    <header>
+      <span class="tag">sarmon-group</span>
+      <a class="github-link" href="https://github.com/sarmon-group" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+        sarmon-group
       </a>
-      <ul class="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#services">Services</a></li>
-        <li><a href="#values">Values</a></li>
-        <li><a href="#contact" class="btn btn-nav">Contact Us</a></li>
+    </header>
+
+    <section class="hero">
+      <p class="mono">Politecnico di Milano · Geoinformatics Engineering</p>
+      <h1>SARMON</h1>
+      <p class="subtitle">SAR processing research group building open tools<br>for Sentinel-1 analysis and disaster response.</p>
+    </section>
+
+    <section class="work">
+      <p class="work-label mono">Current work</p>
+      <ul class="work-list">
+        <li>
+          <span class="num">01</span>
+          <div>
+            <strong>Sentinel-1 Decoder Library</strong>
+            <span>Level-0 raw data decoding for IW and EW acquisition modes.</span>
+          </div>
+        </li>
+        <li>
+          <span class="num">02</span>
+          <div>
+            <strong>Range-Doppler Algorithm</strong>
+            <span>SAR image formation — range compression, RCMC, azimuth compression.</span>
+          </div>
+        </li>
+        <li>
+          <span class="num">03</span>
+          <div>
+            <strong>TOPS Mode Support</strong>
+            <span>Terrain Observation with Progressive Scans — burst synchronisation and deramping.</span>
+          </div>
+        </li>
+        <li>
+          <span class="num">04</span>
+          <div>
+            <strong>Post-Earthquake Damage Detection</strong>
+            <span>Coherence-based change detection using multi-temporal Sentinel-1 SAR interferometry.</span>
+          </div>
+        </li>
       </ul>
-      <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-    </nav>
-  </header>
+    </section>
+  </main>
 
-  <!-- HERO -->
-  <section class="hero" id="home">
-    <div class="hero-bg">
-      <div class="hero-shape shape-1"></div>
-      <div class="hero-shape shape-2"></div>
-      <div class="hero-shape shape-3"></div>
-    </div>
-    <div class="container hero-content">
-      <span class="hero-eyebrow reveal">Welcome to Sarmon Group</span>
-      <h1 class="reveal reveal-delay-1">Building a Better<br /><em>Future Together</em></h1>
-      <p class="hero-sub reveal reveal-delay-2">
-        A European group committed to sustainable growth, operational excellence,
-        and long-term partnerships across industries.
-      </p>
-      <div class="hero-actions reveal reveal-delay-3">
-        <a href="#services" class="btn btn-primary">Our Services</a>
-        <a href="#contact" class="btn btn-outline">Get in Touch</a>
-      </div>
-    </div>
-    <div class="hero-scroll-hint">
-      <span>Scroll</span>
-      <div class="scroll-line"></div>
-    </div>
-  </section>
-
-  <!-- STATS -->
-  <section class="stats">
-    <div class="container stats-grid">
-      <div class="stat-item reveal">
-        <strong class="count" data-target="15">0</strong><span>+</span>
-        <p>Years of Experience</p>
-      </div>
-      <div class="stat-item reveal reveal-delay-1">
-        <strong class="count" data-target="40">0</strong><span>+</span>
-        <p>Projects Delivered</p>
-      </div>
-      <div class="stat-item reveal reveal-delay-2">
-        <strong class="count" data-target="12">0</strong><span>+</span>
-        <p>Countries Reached</p>
-      </div>
-      <div class="stat-item reveal reveal-delay-3">
-        <strong class="count" data-target="200">0</strong><span>+</span>
-        <p>Partners Worldwide</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ABOUT -->
-  <section class="about section" id="about">
-    <div class="container about-grid">
-      <div class="about-visual reveal">
-        <div class="about-img-wrap">
-          <div class="about-accent"></div>
-          <div class="about-card-block">
-            <div class="card-icon">🌍</div>
-            <p>Pan-European presence<br/>with global reach</p>
-          </div>
-        </div>
-      </div>
-      <div class="about-text">
-        <span class="section-eyebrow reveal">Who We Are</span>
-        <h2 class="reveal reveal-delay-1">A Group Built on<br/>Trust &amp; Excellence</h2>
-        <p class="reveal reveal-delay-2">
-          Sarmon Group is a diversified European holding company with deep roots in sustainable development,
-          infrastructure, and business advisory services. We partner with organisations to help them grow
-          with clarity, confidence, and impact.
-        </p>
-        <p class="reveal reveal-delay-2">
-          From strategy to execution, our teams operate with rigour and care — bringing together
-          world-class expertise and local insight to deliver results that last.
-        </p>
-        <a href="#contact" class="btn btn-primary reveal reveal-delay-3">Work With Us</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- SERVICES -->
-  <section class="services section" id="services">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-eyebrow reveal">What We Do</span>
-        <h2 class="reveal reveal-delay-1">Our Core Services</h2>
-        <p class="section-sub reveal reveal-delay-2">
-          We operate across a range of disciplines, bringing integrated expertise to every engagement.
-        </p>
-      </div>
-      <div class="services-grid">
-        <div class="service-card reveal">
-          <div class="service-icon">
-            <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="20" stroke="currentColor" stroke-width="2"/><path d="M16 24l5 5 11-11" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </div>
-          <h3>Strategic Consulting</h3>
-          <p>Helping organisations define direction, optimise operations, and unlock new growth opportunities with evidence-based strategies.</p>
-        </div>
-        <div class="service-card reveal reveal-delay-1">
-          <div class="service-icon">
-            <svg viewBox="0 0 48 48" fill="none"><rect x="8" y="8" width="32" height="32" rx="4" stroke="currentColor" stroke-width="2"/><path d="M16 24h16M24 16v16" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
-          </div>
-          <h3>Infrastructure &amp; Development</h3>
-          <p>End-to-end project management and development for infrastructure, real estate, and large-scale construction initiatives.</p>
-        </div>
-        <div class="service-card reveal reveal-delay-2">
-          <div class="service-icon">
-            <svg viewBox="0 0 48 48" fill="none"><path d="M24 8l4 8 9 1.3-6.5 6.3 1.5 9L24 28l-8 4.6 1.5-9L11 17.3l9-1.3z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
-          </div>
-          <h3>Investment &amp; Finance</h3>
-          <p>Structuring capital, identifying opportunities, and managing portfolios across European and emerging markets.</p>
-        </div>
-        <div class="service-card reveal">
-          <div class="service-icon">
-            <svg viewBox="0 0 48 48" fill="none"><circle cx="18" cy="20" r="8" stroke="currentColor" stroke-width="2"/><circle cx="30" cy="20" r="8" stroke="currentColor" stroke-width="2"/><path d="M8 38c0-5.5 4.5-10 10-10h12c5.5 0 10 4.5 10 10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-          </div>
-          <h3>Business Partnerships</h3>
-          <p>Building long-term alliances with enterprises, governments, and NGOs to co-create value across borders.</p>
-        </div>
-        <div class="service-card reveal reveal-delay-1">
-          <div class="service-icon">
-            <svg viewBox="0 0 48 48" fill="none"><path d="M12 36V20M20 36V12M28 36V24M36 36V16" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
-          </div>
-          <h3>Market Expansion</h3>
-          <p>Guiding businesses through entry into new European markets with regulatory, cultural, and commercial intelligence.</p>
-        </div>
-        <div class="service-card reveal reveal-delay-2">
-          <div class="service-icon">
-            <svg viewBox="0 0 48 48" fill="none"><path d="M24 10v28M10 24h28" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><circle cx="24" cy="24" r="14" stroke="currentColor" stroke-width="2"/></svg>
-          </div>
-          <h3>Sustainability &amp; ESG</h3>
-          <p>Embedding environmental, social, and governance frameworks into business models for responsible, durable growth.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- VALUES -->
-  <section class="values section" id="values">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-eyebrow reveal">Our Foundation</span>
-        <h2 class="reveal reveal-delay-1">What Drives Us</h2>
-      </div>
-      <div class="values-grid">
-        <div class="value-item reveal">
-          <div class="value-num">01</div>
-          <h3>Integrity</h3>
-          <p>We act with honesty and transparency in every relationship and every decision we make.</p>
-        </div>
-        <div class="value-item reveal reveal-delay-1">
-          <div class="value-num">02</div>
-          <h3>Excellence</h3>
-          <p>We hold ourselves to the highest standards of quality, detail, and professional care.</p>
-        </div>
-        <div class="value-item reveal reveal-delay-2">
-          <div class="value-num">03</div>
-          <h3>Innovation</h3>
-          <p>We embrace new thinking, challenge convention, and invest in ideas that shape the future.</p>
-        </div>
-        <div class="value-item reveal reveal-delay-3">
-          <div class="value-num">04</div>
-          <h3>Partnership</h3>
-          <p>We succeed when our partners succeed — collaboration is at the heart of everything we do.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CTA BANNER -->
-  <section class="cta-band">
-    <div class="container cta-content reveal">
-      <h2>Ready to build something great?</h2>
-      <p>Let's explore how Sarmon Group can support your goals.</p>
-      <a href="#contact" class="btn btn-light">Start the Conversation</a>
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section class="contact section" id="contact">
-    <div class="container contact-grid">
-      <div class="contact-info">
-        <span class="section-eyebrow reveal">Get In Touch</span>
-        <h2 class="reveal reveal-delay-1">Let's Talk</h2>
-        <p class="reveal reveal-delay-2">
-          Whether you're looking for a strategic partner, an investment opportunity, or simply want to
-          learn more about Sarmon Group — we'd love to hear from you.
-        </p>
-        <ul class="contact-details reveal reveal-delay-2">
-          <li>
-            <svg viewBox="0 0 24 24" fill="none"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="currentColor"/></svg>
-            <span>Europe — sarmon.eu</span>
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="none"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" fill="currentColor"/></svg>
-            <span>info@sarmon.eu</span>
-          </li>
-        </ul>
-      </div>
-      <form class="contact-form reveal reveal-delay-2" id="contact-form" novalidate>
-        <div class="form-row">
-          <div class="form-group">
-            <label for="name">Full Name</label>
-            <input type="text" id="name" name="name" placeholder="Your name" required />
-          </div>
-          <div class="form-group">
-            <label for="email">Email Address</label>
-            <input type="email" id="email" name="email" placeholder="your@email.com" required />
-          </div>
-        </div>
-        <div class="form-group">
-          <label for="subject">Subject</label>
-          <input type="text" id="subject" name="subject" placeholder="How can we help?" />
-        </div>
-        <div class="form-group">
-          <label for="message">Message</label>
-          <textarea id="message" name="message" rows="5" placeholder="Tell us about your project or enquiry..." required></textarea>
-        </div>
-        <button type="submit" class="btn btn-primary btn-full">Send Message</button>
-        <p class="form-status" id="form-status" aria-live="polite"></p>
-      </form>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer class="footer">
-    <div class="container footer-inner">
-      <div class="footer-brand">
-        <a href="#" class="logo">
-          <span class="logo-mark">S</span>
-          <span class="logo-text">Sarmon<span>Group</span></span>
-        </a>
-        <p>Building a better future through excellence, integrity, and lasting partnerships.</p>
-      </div>
-      <div class="footer-links">
-        <div class="footer-col">
-          <h4>Company</h4>
-          <ul>
-            <li><a href="#about">About Us</a></li>
-            <li><a href="#services">Services</a></li>
-            <li><a href="#values">Our Values</a></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h4>Contact</h4>
-          <ul>
-            <li><a href="mailto:info@sarmon.eu">info@sarmon.eu</a></li>
-            <li><a href="#contact">Send a Message</a></li>
-          </ul>
-        </div>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <div class="container">
-        <p>&copy; <span id="year"></span> Sarmon Group. All rights reserved.</p>
-        <p><a href="#">Privacy Policy</a> · <a href="#">Terms</a></p>
-      </div>
-    </div>
+  <footer>
+    <span class="mono">sarmon.eu</span>
+    <span class="dot">·</span>
+    <span>More coming soon.</span>
   </footer>
 
   <script src="js/main.js"></script>
